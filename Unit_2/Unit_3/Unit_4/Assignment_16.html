@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<p id="para">This text can be hidden or shown.</p>
+<button onclick="toggleText()">Toggle</button>
+
+<script>
+function toggleText() {
+  document.getElementById("para").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>

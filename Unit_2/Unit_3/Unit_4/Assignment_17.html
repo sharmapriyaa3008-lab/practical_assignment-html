@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Click Me</button>
+<p id="msg"></p>
+
+<script>
+let button = document.getElementById("btn");
+
+button.addEventListener("click", function() {
+  document.getElementById("msg").innerHTML = "Button Clicked!";
+});
+
+document.addEventListener("keydown", function(event) {
+  console.log("Key pressed:", event.key);
+});
+</script>
+
+</body>
+</html>

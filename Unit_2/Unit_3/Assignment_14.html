@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+<h3>Student Form</h3>
+
+<form onsubmit="return validate()">
+
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<script>
+function validate() {
+
+    var name = document.getElementById("name").value;
+    var email = document.getElementById("email").value;
+
+    if (name == "") {
+        alert("Please enter your name");
+        return false;
+    }
+
+    if (email == "") {
+        alert("Please enter your email");
+        return false;
+    }
+
+    alert("Form submitted successfully");
+    return true;
+}
+</script>
+
+</body>
+</html>

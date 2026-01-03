@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Div and Span Layout</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f9f9f9;
+    }
+    .header, .footer {
+      background-color: #2196f3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .main {
+      display: flex;
+      margin: 20px;
+    }
+    .sidebar {
+      width: 30%;
+      background-color: #e3f2fd;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .content {
+      width: 70%;
+      background-color: #fff;
+      padding: 15px;
+      margin-left: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    span {
+      color: #ff5722;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>My Portfolio Website</h1>
+  </div>
+
+  <div class="main">
+    <div class="sidebar">
+      <h3>Navigation</h3>
+      <ul>
+        <li>Home</li>
+        <li>Projects</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2>Welcome!</h2>
+      <p>Hello, I'm <span>Priya</span>. I am passionate about web design and front-end development.</p>
+      <p>This layout is made using <span>div</span> and <span>span</span> elements with CSS styling.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 Priya | All Rights Reserved</p>
+  </div>
+
+</body>
+</html>
